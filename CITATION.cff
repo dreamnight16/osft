@@ -7,7 +7,7 @@ authors:
 title: "OSFT: Orthogonal Subspace Fine-Tuning for Physics-Constrained TopologyGAN"
 version: 1.0.0
 date-released: 2026-06-12
-url: "https://github.com/sixtdreanight/osft"
+url: "https://github.com/dreamnight16/osft"
 license: MIT
 type: software
-repository-code: "https://github.com/sixtdreanight/osft"
+repository-code: "https://github.com/dreamnight16/osft"

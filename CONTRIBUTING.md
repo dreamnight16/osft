@@ -13,7 +13,7 @@ Thanks for your interest in contributing.
 ## Getting Started
 
 ```bash
-git clone https://github.com/sixtdreanight/osft.git
+git clone https://github.com/dreamnight16/osft.git
 cd osft
 pip install -e ".[dev]"
 pytest
@@ -53,4 +53,4 @@ See `docs/notes/` for complete experiment logs.
 
 ## Questions?
 
-Open a [GitHub Discussion](https://github.com/sixtdreanight/osft/discussions) or issue.
+Open a [GitHub Discussion](https://github.com/dreamnight16/osft/discussions) or issue.

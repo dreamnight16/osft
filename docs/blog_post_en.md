@@ -12,7 +12,7 @@
 
 When fine-tuning a pretrained TopologyGAN with physics losses, **99.5% of the physics gradient concentrates in the SVD principal subspace** (η = 0.005), rather than the 20% predicted by uniform spectral energy distribution (η = 0.20). This **40× concentration anomaly** overturns the earlier hypothesis of "natural gradient orthogonality" and reveals a deeper mechanism: physics loss gradients are **structurally aligned** with SVD principal directions — both being governed by the low-order eigenmodes of the elasticity PDE. From this theoretical understanding, we derive OSFT: freeze the principal subspace to preserve implicit physical priors, redirect parameter updates to the residual subspace to adapt to specific load cases. The result: 0.7% trainable parameters, IOU matched to pretrained level, MSE ↓26.6%. We further prove that SVD structural importance (ρ = 0.117, nearly orthogonal to Fisher information) constitutes an independent knowledge protection paradigm from EWC.
 
-**Code**: [github.com/sixtdreanight/osft](https://github.com/sixtdreanight/osft)
+**Code**: [github.com/dreamnight16/osft](https://github.com/dreamnight16/osft)
 
 ---
 
@@ -243,11 +243,11 @@ Quantitative verification of this hypothesis requires two experiments: (1) pertu
 
 ## Links & Resources
 
-- **Repository**: [github.com/sixtdreanight/osft](https://github.com/sixtdreanight/osft)
+- **Repository**: [github.com/dreamnight16/osft](https://github.com/dreamnight16/osft)
 - **Prior work (theoretical framework & verification plan)**: [Orthogonal Subspace Fine-Tuning for Physics-Constrained Lightweight TopologyGAN](https://dreamnight.net.cn/posts/GAN)
-- **Pretrained weights & dataset**: [huggingface.co/DreamNight16/osft-weights](https://huggingface.co/DreamNight16/osft-weights)
+- **Pretrained weights**: [huggingface.co/DreamNight16/osft-weights](https://huggingface.co/DreamNight16/osft-weights)
 - **Full experiment logs**: See repo `docs/notes/`
-- **Discussion**: [GitHub Issues](https://github.com/sixtdreanight/osft/issues)
+- **Discussion**: [GitHub Issues](https://github.com/dreamnight16/osft/issues)
 
 ---
 

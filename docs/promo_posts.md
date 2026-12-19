@@ -6,7 +6,7 @@
 
 We found why fine-tuning destroys topology, and built OSFT: freeze 99.3% of weights, match full fine-tuning with just 0.7% parameters.
 
-Code: github.com/sixtdreanight/osft 🧵
+Code: github.com/dreamnight16/osft 🧵
 
 ---
 
@@ -20,7 +20,7 @@ Code: github.com/sixtdreanight/osft 🧵
 
 4/ Is this just EWC with SVD? No. We measured the correlation between SVD principal directions and Fisher information diagonals: ρ = 0.117. Near zero. SVD and Fisher protect fundamentally different knowledge. Complementary mechanisms.
 
-5/ Honest limits: OSFT is a conservative strategy — U-shaped advantage curve over pretraining quality. Cross-domain (synthetic→real) fails — OSFT protects the wrong knowledge. τ=0.80 is the sweet spot. Full writeup in the blog. Code: github.com/sixtdreanight/osft
+5/ Honest limits: OSFT is a conservative strategy — U-shaped advantage curve over pretraining quality. Cross-domain (synthetic→real) fails — OSFT protects the wrong knowledge. τ=0.80 is the sweet spot. Full writeup in the blog. Code: github.com/dreamnight16/osft
 
 ---
 
@@ -50,7 +50,7 @@ OSFT is a conservative strategy. It excels at the extremes of pretraining qualit
 
 GANs in topology optimization are being replaced by diffusion models. The most scientifically interesting hypothesis — that SVD directions encode PDE eigenmodes — still needs verification. I'd rather share the results openly than force a premature publication.
 
-All code, experiments, and a detailed blog post are available at: github.com/sixtdreanight/osft
+All code, experiments, and a detailed blog post are available at: github.com/dreamnight16/osft
 
 Happy to discuss or collaborate on the open questions.
 
@@ -72,7 +72,7 @@ Happy to discuss or collaborate on the open questions.
 
 没投论文。GAN 在拓扑优化领域正被扩散模型取代，核心假说（SVD 方向编码 PDE 本征模态）还没验证，不想为发而发。
 
-代码开源，博客有完整分析：github.com/sixtdreanight/osft
+代码开源，博客有完整分析：github.com/dreamnight16/osft
 
 欢迎讨论、提 issue、或者一起把那个没做完的验证实验跑了。
 
@@ -98,6 +98,6 @@ This gradient-concentration mechanism explains catastrophic forgetting in physic
 
 **Limits**: Conservative strategy (U-shaped advantage over pretraining quality). Cross-domain fails. τ=0.80 is the robust optimum.
 
-**Code & full writeup**: github.com/sixtdreanight/osft
+**Code & full writeup**: github.com/dreamnight16/osft
 
 Not submitting as a paper — GANs are being overtaken by diffusion models in TO, and the core hypothesis (SVD directions encode PDE eigenmodes) still needs verification. Happy to collaborate on the open questions.
